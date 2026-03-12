@@ -1,7 +1,7 @@
 #  India T20 World Cup Performance Dashboard
 Power BI dashboard analyzing India's T20 World Cup performance with batting, bowling, and match result insights.#  India T20 World Cup Performance Dashboard
 
-## 📊 Project Overview
+##  Project Overview
 This project analyzes **India's performance in the T20 World Cup** using an interactive **Power BI dashboard**.
 
 The dashboard provides insights into **batting performance, bowling performance, match statistics, and match results** to identify key contributors and team performance patterns.
@@ -10,13 +10,13 @@ This project demonstrates **sports analytics, data visualization, and dashboard 
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
-![Dashboard](T20 Worldcup analysis.png)
+![Dashboard](T20%20Worldcup%20analysis.png)
 
 ---
 
-## 📊 Key Metrics
+##  Key Metrics
 - **Total Matches:** 9
 - **Total Wickets:** 124
 - **Total Runs:** 3000+
@@ -25,7 +25,7 @@ This project demonstrates **sports analytics, data visualization, and dashboard 
 
 ---
 
-## 🏏 Batting Performance
+##  Batting Performance
 The batting performance chart highlights the **top run scorers for India in the tournament**.
 
 Top contributors include:
@@ -37,18 +37,18 @@ Top contributors include:
 
 ---
 
-## 🎯 Bowling Performance
+##  Bowling Performance
 The bowling performance chart shows **players with the highest wicket counts**.
 
 Key bowlers include:
 - Jasprit Bumrah
 - Arshdeep Singh
 - Axar Patel
-- Kuldeep Yadav
+-  Varun Chakaravarthy
 
 ---
 
-## 🏆 Match Results
+##  Match Results
 The results visualization shows the **win distribution of India in the tournament**.
 
 - India won **8 out of 9 matches**
@@ -56,13 +56,13 @@ The results visualization shows the **win distribution of India in the tournamen
 
 ---
 
-## 🛠 Tools & Technologies
+##  Tools & Technologies
 - **Power BI** – Data visualization and dashboard development
 - **Microsoft Excel** – Data cleaning and preparation
 
 ---
 
-## 🎯 Project Objective
+##  Project Objective
 The objective of this project is to:
 
 - Analyze **India's T20 World Cup performance**
